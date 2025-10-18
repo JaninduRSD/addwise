@@ -1,0 +1,28 @@
+# FastAPI and ASGI server
+fastapi==0.116.1
+uvicorn[standard]==0.35.0
+
+# Database
+SQLAlchemy==2.0.43
+alembic==1.16.4
+psycopg2-binary==2.9.10
+
+# HTTP client for inter-service communication
+httpx==0.28.1
+
+# Configuration and environment
+python-dotenv==1.1.1
+pydantic-settings==2.3.0
+
+# Authentication and security
+python-jose==3.3.0
+cryptography==45.0.6
+firebase-admin==6.4.0
+
+# Core dependencies
+pydantic==2.11.7
+starlette==0.47.2
+
+# Development and testing (optional)
+# pytest==8.0.0
+# pytest-asyncio==0.23.5

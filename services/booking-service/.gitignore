@@ -1,0 +1,24 @@
+# Ignore Python virtual environment folders
+venv/
+ENV/
+env/
+
+# Ignore environment variable files
+.env
+
+# Ignore Firebase service account keys
+serviceAccountKey.json
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# Alembic bytecode (safe to ignore)
+alembic/__pycache__/
+
+# VSCode and other IDE configs
+.vscode/
+.idea/
